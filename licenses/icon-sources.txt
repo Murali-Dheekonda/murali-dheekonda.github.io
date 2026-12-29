@@ -1,0 +1,7 @@
+Devicon 2.18.0 (MIT) and Simple Icons 16.42.0 (CC0) — locally bundled selected icons.
+Trademark rights remain with the respective owners. Icons identify tools, not affiliation.
+Original labelled glyphs are used where a brand icon is not available:
+sql, etl, modelling, quality, excel, dax, analysis, statistics, forecast, xgboost, lightgbm, shap, nlp, features, evaluation, vit, anomaly, sagemaker, boto3, cicd, api, agile
+Additional branded icons: SVG Logos (Gil Barbara), CC0-1.0, via @iconify-json/logos 1.2.21. https://github.com/gilbarbara/logos
+
+C and C++: original labelled glyph icons, included to identify programming languages.
